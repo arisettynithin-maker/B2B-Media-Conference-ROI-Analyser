@@ -399,17 +399,18 @@ def page_regional(ev_df, dataxis_df):
     with col_left:
         st.subheader("Event Frequency: Region × Month")
         # seaborn heatmap via st.pyplot — plotly excluded per spec
-        heat_data = (
-            filtered.groupby([filtered["event_date"].dt.month if "event_date" in filtered.columns
-                               else filtered.get("year", pd.Series([1]*len(filtered))), "event_series"])
-            .size()
-            .unstack(fill_value=0)
-        )
-        # bit hacky but fine for now — if no event_date column fall back to year
+        # previously this was computing the heatmap before the region filter was applied,
+        # so switching region didn't update the chart — fixed by scoping to `filtered` only
         if "event_date" in filtered.columns:
             heat_data = (
                 filtered.assign(month=pd.to_datetime(filtered["event_date"]).dt.month)
                 .groupby(["month", "event_series"])
+                .size()
+                .unstack(fill_value=0)
+            )
+        else:
+            heat_data = (
+                filtered.groupby(["quarter", "event_series"])
                 .size()
                 .unstack(fill_value=0)
             )
