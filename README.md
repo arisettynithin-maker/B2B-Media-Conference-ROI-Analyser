@@ -11,7 +11,17 @@ Dataxis runs 20+ conferences a year across six global regions — Nextv Series, 
 Leadership can't easily answer "which events are growing?", "which sponsor tiers retain?", or "which regions produce the highest revenue per attendee?" — and without that, resource allocation decisions fall back on gut feel. Whoever fills the BI Analyst role will likely own this exact problem. So I built a prototype of what that BI layer could look like.
 
 ---
+Live Link: https://b2b-media-conference-roi-analyser.streamlit.app/
 
+<img width="1835" height="900" alt="image" src="https://github.com/user-attachments/assets/a8faf738-fbfb-4ccb-9cbe-b5a1aac1f05d" />
+
+<img width="1843" height="919" alt="image" src="https://github.com/user-attachments/assets/e8ae7f42-9a50-45e3-bcfb-b936ceffab88" />
+
+<img width="1827" height="875" alt="image" src="https://github.com/user-attachments/assets/e2311631-e8b5-4041-8fc7-a6a29613daa0" />
+
+<img width="1837" height="899" alt="image" src="https://github.com/user-attachments/assets/22de01f8-b23c-4b86-8900-480c8375471e" />
+
+---
 ## What I built
 
 **Three data sources:**
